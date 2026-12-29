@@ -1,38 +1,23 @@
-# nyomozoiroda
+# Noir Nyomozóiroda – Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+Ügy- és gyanúsított-nyilvántartó webalkalmazás Vue 3 alapú kliensfelülete.
+- **Backend repó:** https://github.com/Fear2352/noir-nyomozoiroda-backend
 
-## Recommended IDE Setup
+## Technológiák
+- Vue 3 (Options API)
+- Axios
+- Vite 8
+- Bootstrap 5.3 (CDN, dark téma)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Funkciók
+- **Akták nézet (`CaseList.vue`):** folyamatban lévő és lezárt bűnügyi akták megjelenítése a kapcsolt gyanúsítottakkal, egykattintásos ügy lezárása (`PUT /api/cases/{id}`).
+- **Gyanúsítottak nézet (`SuspectRegistry.vue`):** gyanúsítottak táblázatos nyilvántartása, új gyanúsított rögzítése kiválasztott aktához (`POST /api/suspects`).
 
-## Recommended Browser Setup
+## Telepítés és futtatás
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+```bash
+git clone https://github.com/Fear2352/noir-nyomozoiroda-frontend.git
+cd noir-nyomozoiroda-frontend
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
 ```
