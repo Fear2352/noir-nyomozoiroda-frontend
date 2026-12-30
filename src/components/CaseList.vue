@@ -12,7 +12,7 @@ import axios from 'axios';
                     let response = await axios.put('http://localhost:8000/api/cases/'+index);
                     this.$emit('refreshCases');
                 } catch (error) {
-                    alert(error.errors.uzenet);
+                    alert(error.response?.data?.uzenet ?? error.message);
                 }
             }
         },
